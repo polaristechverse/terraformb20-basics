@@ -1,0 +1,12 @@
+variable "vpc_cidr" {}
+variable "vpc_name" {}
+variable "igw_name" {}
+variable "subnet1_cidr" {}
+variable "az1" {}
+variable "subnet1_name" {}
+variable "subnet2_cidr" {}
+variable "az2" {}
+variable "subnet2_name" {}
+variable "subnet3_cidr" {}
+variable "az3" {}
+variable "subnet3_name" {}
